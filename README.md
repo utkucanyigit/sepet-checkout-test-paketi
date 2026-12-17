@@ -43,9 +43,16 @@ Her senaryo iki kullanıcıyla çalıştırıldı: `standard_user` (normal) ve `
 
 ## Dosyalar
 
-- `Sepet-Test-Senaryolari-Story1.xlsx`: tüm senaryolar (üç sekme)
-- Jira ekran görüntüleri: Pano, SDQ-5 ve SDQ-6 hata kayıtları
+- `Sepet-Test-Senaryolari-Story1.xlsx`: tüm senaryolar (üç sekme: Story 1, 2, 3)
+- `SDQ-5.png`, `SDQ-6.png`: Jira hata kayıtları
 
+## Jira hata kayıtları
+
+### SDQ-5
+![SDQ-5](SDQ-5.png)
+
+### SDQ-6
+![SDQ-6](SDQ-6.png)
 ## Araçlar
 
 Jira (Scrum), Excel, Chrome DevTools
